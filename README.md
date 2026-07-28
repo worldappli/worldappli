@@ -146,7 +146,7 @@ Building production-like data platforms and sharing real-world projects covering
 
 # 📬 Contact
 
-- **LinkedIn:** https://www.linkedin.com/
+- **LinkedIn:** https://www.linkedin.com/in/ruben-kloutse-502026330
 - **GitHub:** https://github.com/worldappli
 - **Email:** rubenkloutse@worldappli.com
 
