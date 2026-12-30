@@ -1,6 +1,6 @@
 # Ruben Kloutse
 
-**Softwareentwickler und Data Engineer** · Raum Nürnberg · verfügbar ab März 2027
+**Softwareentwickler und Data Engineer** · Deutschland
 
 Ich entwickle seit 2018 selbstständig Software für Schulen und Betriebe, von der Anforderungsaufnahme über Datenbank und Backend bis zum laufenden Betrieb. Dazu baue ich Datenplattformen mit Python, SQL und PostgreSQL, von der Datenaufnahme bis zum Dashboard.
 
@@ -43,11 +43,11 @@ Verarbeitung großer Parquet-Datensätze mit PySpark und stapelweise mit PyArrow
 
 - **Seit 2018:** Gründer und freiberuflicher Softwareentwickler, WorldAppli
 - **2023 bis 2024:** Dozent für Datenbanken und Webentwicklung, Collège de Paris Supérieur, Lomé
-- **2025 bis 2026:** Weiterbildung im Data Engineering, yourdata GmbH, Stuttgart (Abschlussarbeit eingereicht, Zertifikat ausstehend)
+- **2025 bis 2026:** Weiterbildung im Data Engineering, yourdata GmbH, Stuttgart
 - **2019:** Bachelor-Abschluss (Licence) in Software-Engineering, DEFITECH, Lomé
 
 **Sprachen:** Französisch (Muttersprache), Deutsch (B1), Englisch (B1)
 
 ---
 
-*In short: software developer and data engineer based near Nuremberg, Germany. I build business web applications (Laravel, Spring Boot, React) and data platforms (Python, PostgreSQL, Airflow, AWS). Available from March 2027.*
+*In short: software developer and data engineer based in Germany. I build business web applications (Laravel, Spring Boot, React) and data platforms (Python, PostgreSQL, Airflow, AWS).*
