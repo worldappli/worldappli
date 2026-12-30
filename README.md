@@ -1,155 +1,53 @@
-# 👋 Hi, I’m **Ruben KLOUTSE**
+# Ruben Kloutse
 
-## 🚀 Senior Software & Data Engineer
+**Softwareentwickler und Data Engineer** · Raum Nürnberg · verfügbar ab März 2027
 
-🇩🇪 Based in Germany
+Ich entwickle seit 2018 selbstständig Software für Schulen und Betriebe, von der Anforderungsaufnahme über Datenbank und Backend bis zum laufenden Betrieb. Dazu baue ich Datenplattformen mit Python, SQL und PostgreSQL, von der Datenaufnahme bis zum Dashboard.
 
-I design and build scalable **Data Engineering platforms** combining **Software Engineering, Big Data and Cloud technologies**.
+[LinkedIn](https://www.linkedin.com/in/ruben-kloutse-502026330) · [worldappli.com](https://worldappli.com) · [rubenkloutse@worldappli.com](mailto:rubenkloutse@worldappli.com)
 
----
+## Ausgewählte Projekte
 
-## 🎯 Professional Focus
+### MonÉcole: Schulverwaltung als Webanwendung
 
-- Data Engineering
-- Big Data Processing
-- Cloud Computing (AWS)
-- ETL Development
-- Data Warehouse & Data Vault
-- Backend Development
-- Data Analytics & BI
+<a href="https://monecole.worldappli.com"><img src="assets/monecole-dashboard.jpg" alt="Dashboard von MonÉcole mit Schülerzahlen und Schulgeld (Demodaten)" width="720"></a>
 
----
+Eine Anwendung für mehrere Schulen: Schulgeld, Personal, Lohnabrechnung, Noten und Zeugnisse. Mit Rechteverwaltung, Mobile Payment, zweisprachiger Oberfläche, automatisierten Tests und automatischem Deployment. KI-gestützt entwickelt, der Quellcode ist privat.
 
-## 🛠 Tech Stack
+`Laravel` `PHP` `MySQL` `GitHub Actions` · **[monecole.worldappli.com](https://monecole.worldappli.com)**
 
-### 💻 Programming
-`Java` `Python` `PHP` `JavaScript`
+### [German Labour Market Data Warehouse](https://github.com/worldappli/labour-market-data-platform)
 
-### ⚙️ Backend & APIs
-`Spring Boot` `REST API`
+Abschlussarbeit meiner Weiterbildung im Data Engineering. Das Data Warehouse führt Arbeitsmarktdaten der Bundesagentur für Arbeit (401 Kreise) und von Eurostat zusammen, mit Historisierung, automatischen Qualitätsprüfungen und wiederholbaren Ladeprozessen. Die zentrale Ladeabfrage habe ich im Test von rund 18,5 Minuten auf rund 14 Sekunden verkürzt.
 
-### 🗄 Databases
-`PostgreSQL` `MySQL` `SQL`
+`Python` `PostgreSQL` `Data Vault 2.0` `Airflow` `Docker` `Superset`
 
-### 📊 Data Engineering
-`Data Warehouse` `Data Mart` `Data Vault` `ETL` `Pentaho PDI` `Metadata Injection`
+### [NYC Taxi: Datenplattform auf AWS](https://github.com/worldappli/tlc-trip-record-data)
 
-### 🔥 Big Data
-`Apache Spark` `PySpark` `Parquet` `Batch Processing` `Out-of-Core Processing`
+Verarbeitung großer Parquet-Datensätze mit PySpark und stapelweise mit PyArrow, gesteuert mit Airflow in Docker. Die Infrastruktur ist mit CloudFormation beschrieben.
 
-### 🔄 DataOps
-`Apache Airflow` `Docker`
+`Python` `PySpark` `AWS` `Airflow` `CloudFormation`
 
-### ☁️ AWS Cloud
-`EC2` `S3` `RDS` `VPC` `CloudFormation` `CloudWatch` `Glue` `Athena` `WAF` `Shield`
+## Technische Kenntnisse
 
-### 📈 BI & Analytics
-`Apache Superset` `Pandas`
+| Bereich | Technologien |
+|---|---|
+| **Backend** | PHP, Laravel, Java, Spring Boot, Python, REST-APIs |
+| **Frontend und Mobile** | JavaScript, React, React Native, HTML, CSS |
+| **CMS und ERP** | WordPress, WooCommerce, Elementor, Joomla, Odoo |
+| **Datenbanken** | PostgreSQL, MySQL, Datenmodellierung |
+| **Data Engineering** | ETL/ELT, Data Vault 2.0, Pandas, Apache Spark, Apache Airflow, Pentaho PDI, Superset |
+| **Cloud und Betrieb** | AWS (S3, EC2, RDS, Glue, Athena), Docker, Git, GitHub Actions |
 
----
+## Werdegang in Kürze
 
-# ⭐ Featured Projects
+- **Seit 2018:** Gründer und freiberuflicher Softwareentwickler, WorldAppli
+- **2023 bis 2024:** Dozent für Datenbanken und Webentwicklung, Collège de Paris Supérieur, Lomé
+- **2025 bis 2026:** Weiterbildung im Data Engineering, yourdata GmbH, Stuttgart (Abschlussarbeit eingereicht, Zertifikat ausstehend)
+- **2019:** Bachelor-Abschluss (Licence) in Software-Engineering, DEFITECH, Lomé
 
-## 🚖 TLC Trip Record Data
-**End-to-End Big Data Platform**
-
-- Airflow orchestration
-- Spark / PySpark processing
-- Docker deployment
-- AWS S3, Glue & Athena
-- PostgreSQL (RDS)
-- Apache Superset dashboards
-
-👉 **Repository:** `tlc-trip-record-data`
+**Sprachen:** Französisch (Muttersprache), Deutsch (B1), Englisch (B1)
 
 ---
 
-## 🛒 Olist eCommerce Data Platform
-**Complete Data Warehouse & Analytics Project**
-
-- Data modeling
-- PostgreSQL
-- AWS Athena
-- Data analysis
-- BI dashboards
-
-👉 **Repository:** `olist-data-platform`
-
----
-
-## 🏗 Pentaho Data Vault
-**Enterprise ETL Solution**
-
-- Hubs
-- Links
-- Satellites
-- Metadata Injection
-- Automated ETL pipelines
-
-👉 **Repository:** `pentaho-data-vault`
-
----
-
-# 🏗 Reference Architecture
-
-```text
-API / CSV
-     │
-     ▼
-AWS S3
-     │
-     ▼
-Glue Data Catalog
-     │
-     ▼
-Airflow
-     │
- ┌───┴────┐
- │        │
- ▼        ▼
-Python   Spark
- │        │
- └───┬────┘
-     ▼
-Parquet
-     ▼
-Athena
-     ▼
-RDS PostgreSQL
-     ▼
-Apache Superset
-```
-
----
-
-# 📚 Currently Learning
-
-- Apache Kafka
-- Kubernetes
-- Terraform
-- CI/CD for Data Engineering
-
----
-
-# 📊 GitHub Goals
-
-Building production-like data platforms and sharing real-world projects covering:
-
-- ETL
-- Big Data
-- Cloud Architecture
-- Workflow Orchestration
-- Analytics Engineering
-- Data Platform Design
-
----
-
-# 📬 Contact
-
-- **LinkedIn:** https://www.linkedin.com/in/ruben-kloutse-502026330
-- **GitHub:** https://github.com/worldappli
-- **Email:** rubenkloutse@worldappli.com
-
----
-
-⭐ *Passionate about Data Engineering, Big Data, Cloud Architecture and scalable software systems.*
+*In short: software developer and data engineer based near Nuremberg, Germany. I build business web applications (Laravel, Spring Boot, React) and data platforms (Python, PostgreSQL, Airflow, AWS). Available from March 2027.*
